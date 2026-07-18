@@ -7,7 +7,7 @@ jobs:
     name: Run pen scan on the web application 
     steps: 
       - name: ZAP Scan 
-        uses: zaproxy/action-baseline@v0.13.0 
+        uses: zaproxy/action-baseline@v0.15.0 
         continue-on-error: true 
         with: 
           token: ${{ secrets.GITHUB_TOKEN }} 
